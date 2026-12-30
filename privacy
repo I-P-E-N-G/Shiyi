@@ -1,0 +1,61 @@
+浏览器扩展隐私政策
+
+拾译 · 本地翻译　 /　 2026 年 12 月 30 日更新
+
+网页在你的电脑上翻译
+
+你点击扩展图标、选择右键翻译或启用自动翻译时，拾译会读取当前网页中可翻译的文字。文字可能包含网页上显示的个人信息。开启场景感知时，拾译还会参考页面标题、文本所在位置的类型和相邻片段，帮助判断词义。
+
+扩展通过浏览器的本机消息通道，把这些内容和语言选择交给同一台电脑上的拾译桌面端。桌面端调用本机模型，译文返回当前标签页。拾译不会把网页内容或译文上传到外部服务器，也不要求登录。
+
+网站权限和设置
+
+手动翻译只需临时访问当前标签页。持续翻译默认关闭。开启时，扩展会请求访问普通 HTTP 和 HTTPS 网页的权限。单独选择“始终翻译此网站”时，只需授权当前主机名。扩展会在有权限的标签页加载完成或切换到前台时，根据网址中的主机名匹配规则。“从不翻译此网站”优先于全局开关。
+
+扩展在浏览器本地保存语言偏好、双语阅读和持续翻译开关，以及你单独设置的主机名与规则。拾译不建立浏览历史或持久翻译记录。为切换原文和加快重复翻译，当前标签页和本机翻译进程会在内存中暂存相关文本。译文插入网页后，网页自身的脚本可能读取显示的内容。
+
+如何清除数据
+
+选择“跟随全局设置”即可删除该网站的例外规则。你也可以关闭持续翻译，在浏览器的扩展管理页撤销网站访问权限。刷新或关闭标签页可清除该页的临时状态，完全退出拾译可释放本机进程的内存缓存。卸载扩展会移除扩展的本地设置，桌面软件及其模型和设置需单独管理。
+
+联网和数据用途
+
+首次使用桌面端需要联网从魔搭社区下载模型。下载服务可能接收 IP 地址等常规请求信息，模型下载请求不包含待翻译的网页内容。正常浏览网页和访问外部链接仍受相应网站的隐私政策约束。
+
+拾译仅为提供网页翻译及相关显示和网站设置功能使用上述数据。我们不出售这些数据，不将其用于广告、用户画像或信用评估，也不向第三方提供网页内容供其使用或人工审阅。拾译对通过 Google API 获取的信息的使用遵守 Chrome 应用商店的用户数据政策及有限使用要求 (https://developer.chrome.com/docs/webstore/program-policies/limited-use)。
+
+联系我们
+
+如有疑问，请通过 GitHub Issues (https://github.com/I-P-E-N-G/Shiyi/issues) 联系开发者。这是公开页面，请勿提交私人网页内容或账号信息。
+
+----------------------------------------
+
+Extension privacy policy
+
+Shiyi · Local Translation　 /　 Updated December 30, 2026
+
+Translation on your computer
+
+When you use the toolbar button or context menu, or when an automatic rule applies, Shiyi reads translatable text on the current page. That text may include personal information shown on the page. With context awareness enabled, Shiyi also uses the page title, the type of text element and short neighboring passages to interpret the text.
+
+The extension passes this information and your language choices to the Shiyi desktop app on the same computer through the browser’s native messaging channel. A local model translates the text and returns the result to the tab. Shiyi does not upload page content or translations to external servers. No account is required.
+
+Site access and preferences
+
+Manual translation uses temporary access to the active tab. Continuous translation is off by default. Enabling it requests access to ordinary HTTP and HTTPS pages. To always translate one site, you can grant access just to that hostname. When an accessible tab finishes loading or becomes active, Shiyi checks the hostname in its URL against your rules. A rule to never translate a site overrides continuous translation.
+
+The extension stores language preferences, bilingual and continuous translation settings, and the hostnames and rules you explicitly select in local browser storage. Shiyi keeps no persistent browsing or translation history. The tab and the local translation process temporarily hold text in memory to restore originals and reuse translations. Scripts on the webpage may be able to read translations displayed in that page.
+
+Removing data
+
+Choose the global default for a site to delete its rule. You can turn off continuous translation and revoke site access in your browser’s extension settings. Reload or close the tab to clear its page state. Fully exit Shiyi to clear its in-memory translation cache. Removing the extension clears its local settings. The desktop app, model and desktop settings are managed separately.
+
+Network use and limits on data use
+
+Initial desktop setup downloads a model from ModelScope. The download service may receive standard request information such as your IP address. The download request contains no webpage text for translation. Normal browsing and external links remain subject to the respective sites’ privacy policies.
+
+Shiyi uses the data described above only for webpage translation, display settings and site rules. We do not sell the data, use it for advertising, profiling or credit decisions, or provide page content to third parties for their use or human review. Shiyi’s use of information obtained through Google APIs complies with the Chrome Web Store User Data Policy and its Limited Use requirements (https://developer.chrome.com/docs/webstore/program-policies/limited-use).
+
+Contact
+
+Contact the developer through GitHub Issues (https://github.com/I-P-E-N-G/Shiyi/issues). Reports are public. Please omit private page content and account details.

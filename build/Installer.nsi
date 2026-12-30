@@ -185,7 +185,7 @@ Section "Install"
     Call CreateDesktopShortcut
   ${EndIf}
   WriteRegStr HKCU "${UninstallKey}" "DisplayName" "拾译"
-  WriteRegStr HKCU "${UninstallKey}" "DisplayVersion" "1.8.0"
+  WriteRegStr HKCU "${UninstallKey}" "DisplayVersion" "1.8.1"
   WriteRegStr HKCU "${UninstallKey}" "InstallLocation" "$INSTDIR"
   WriteRegStr HKCU "${UninstallKey}" "DisplayIcon" "$INSTDIR\App\Shiyi.exe"
   WriteRegStr HKCU "${UninstallKey}" "UninstallString" '"$INSTDIR\Uninstall.exe"'

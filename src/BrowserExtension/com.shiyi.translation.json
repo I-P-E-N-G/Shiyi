@@ -3,5 +3,8 @@
   "description": "拾译本地翻译",
   "path": "Shiyi.exe",
   "type": "stdio",
-  "allowed_origins": ["chrome-extension://cohenjghejnhnonfinmmlljldjeekcjf/"]
+  "allowed_origins": [
+    "chrome-extension://cohenjghejnhnonfinmmlljldjeekcjf/",
+    "chrome-extension://bgnhmnkojhmkpocgnphpaoimhpimhacg/"
+  ]
 }

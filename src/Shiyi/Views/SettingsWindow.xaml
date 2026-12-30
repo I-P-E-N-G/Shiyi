@@ -265,7 +265,7 @@
                         <Image Source="/Assets/icon.png" Width="36" Height="36" RenderOptions.BitmapScalingMode="HighQuality" />
                         <TextBlock Text="{DynamicResource Ui.AppName}" FontWeight="SemiBold" FontSize="21" Margin="11,0,0,0" VerticalAlignment="Center" />
                     </StackPanel>
-                    <TextBlock DockPanel.Dock="Bottom" Text="v1.8.0" Margin="15,0,0,12" Foreground="#768295" FontSize="12" />
+                    <TextBlock DockPanel.Dock="Bottom" Text="v1.8.1" Margin="15,0,0,12" Foreground="#768295" FontSize="12" />
                     <StackPanel>
                         <RadioButton x:Name="GeneralNav" Content="{DynamicResource Ui.General}" Style="{StaticResource NavButton}" Checked="Navigate" IsChecked="True"
                                      Tag="M2,4 H6 M10,4 H18 M2,10 H11 M15,10 H18 M2,16 H5 M9,16 H18 M10,4 A2,2 0 1 1 6,4 A2,2 0 1 1 10,4 M15,10 A2,2 0 1 1 11,10 A2,2 0 1 1 15,10 M9,16 A2,2 0 1 1 5,16 A2,2 0 1 1 9,16" />

@@ -60,7 +60,7 @@ finally { $cabStream.Dispose() }
 Expand-Asset $attachedCab $crtFiles
 Expand-Asset (Join-Path $crtFiles 'a4') $crtFiles
 
-$project = Join-Path $PSScriptRoot 'Shiyi.csproj'
+$project = Join-Path $PSScriptRoot 'src/Shiyi/Shiyi.csproj'
 & $Dotnet publish $project -c Release -r win-x64 --self-contained true -o $stage -p:DebugType=None -p:DebugSymbols=false
 if ($LASTEXITCODE -ne 0) { throw 'The WPF application did not publish.' }
 
@@ -73,7 +73,7 @@ $dictionaryRepo = 'https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb967
 $dictionaryCsv = Get-VerifiedAsset "$dictionaryRepo/ecdict.csv" 'ecdict.csv' 'd1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc'
 $dictionaryLicense = Get-VerifiedAsset "$dictionaryRepo/LICENSE" 'ECDICT-LICENSE' 'f8552dd246f61a4e064569eae6194a01c6b3d63b03bf27c6ca863593c549ed0f'
 Copy-Item -LiteralPath $dictionaryLicense -Destination $stage
-& python (Join-Path $PSScriptRoot 'build-dictionary.py') $dictionaryCsv (Join-Path $stage 'ECDICT.zip')
+& python (Join-Path $PSScriptRoot 'build/build-dictionary.py') $dictionaryCsv (Join-Path $stage 'ECDICT.zip')
 if ($LASTEXITCODE -ne 0) { throw 'The English dictionary could not be built.' }
 
 $ocrTarget = Join-Path $stage 'models/v6'
@@ -115,7 +115,7 @@ foreach ($name in @('LICENSE.txt', 'ThirdPartyNotices.txt')) {
     if (Test-Path -LiteralPath $notice) { Copy-Item -LiteralPath $notice -Destination $stage }
 }
 
-$browserExtension = Join-Path $PSScriptRoot 'BrowserExtension'
+$browserExtension = Join-Path $PSScriptRoot 'src/BrowserExtension'
 $extensionTarget = Join-Path $stage 'BrowserExtension'
 New-Item -ItemType Directory -Force -Path $extensionTarget | Out-Null
 Copy-Item -LiteralPath (Join-Path $browserExtension 'com.shiyi.translation.json') -Destination $stage
@@ -130,7 +130,7 @@ Compress-Archive -Path (Join-Path $extensionTarget '*') -DestinationPath $extens
 
 $installer = Join-Path $dist 'Shiyi-Setup-x64.exe'
 $compiler = Join-Path $nsis 'nsis-3.13/makensis.exe'
-Push-Location $PSScriptRoot
+Push-Location (Join-Path $PSScriptRoot 'build')
 try {
     & $compiler '/V2' '/INPUTCHARSET' 'UTF8' "/DSTAGE=$stage" "/DOUTPUT=$installer" 'Installer.nsi'
     if ($LASTEXITCODE -ne 0) { throw 'NSIS could not build the installer.' }

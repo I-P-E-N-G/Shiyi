@@ -1,9 +1,9 @@
-<p align="center"><img src="BrowserExtension/icon.png" width="72" alt="Shiyi"></p>
+<p align="center"><img src="src/BrowserExtension/icon.png" width="72" alt="Shiyi"></p>
 <h1 align="center">拾译 Shiyi</h1>
 
-**简体中文** · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md)
+**简体中文** · [繁體中文](docs/i18n/README.zh-Hant.md) · [English](docs/i18n/README.en.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md) · [Français](docs/i18n/README.fr.md) · [Deutsch](docs/i18n/README.de.md) · [Español](docs/i18n/README.es.md)
 
-在 Windows 上选中文字、截取屏幕、输入句子或阅读双语网页。首次下载模型后，翻译在本机完成，无需配置云端 API 密钥。
+拾译是一款 Windows 离线翻译工具，支持划词翻译、截图 OCR、双栏输入翻译和 Chrome / Edge 网页双语阅读。首次下载约 1.35 GB 的模型后，翻译在本机完成，无需 API 密钥。
 
 **[Windows x64 安装包](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Chrome / Edge 扩展](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[校验值](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [所有版本](https://github.com/I-P-E-N-G/Shiyi/releases)
 

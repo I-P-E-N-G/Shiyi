@@ -1,13 +1,13 @@
-<p align="center"><img src="BrowserExtension/icon.png" width="72" alt="Shiyi"></p>
+<p align="center"><img src="../../src/BrowserExtension/icon.png" width="72" alt="Shiyi"></p>
 <h1 align="center">拾譯 Shiyi</h1>
 
-[简体中文](README.md) · **繁體中文** · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md)
+[简体中文](../../README.md) · **繁體中文** · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md)
 
 在 Windows 上翻譯選取的文字、螢幕截圖、輸入的句子或整個網頁。下載模型後即可在本機翻譯，無須雲端 API 金鑰。
 
 **[Windows x64 安裝程式](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Chrome / Edge 擴充功能](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[校驗值](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [所有版本](https://github.com/I-P-E-N-G/Shiyi/releases)
 
-![拾譯 設定 · 介面語言](docs/images/settings-zh-Hant.png)
+![拾譯 設定 · 介面語言](../images/settings-zh-Hant.png)
 
 ## 安裝與切換語言
 
@@ -25,7 +25,7 @@
 | 截圖翻譯 | 按 `Ctrl+Alt+X` 拖曳選取區域，按 `Esc` 取消。可更改快捷鍵與譯文覆蓋方式。韓語可作為目標語言，但目前 OCR 無法辨識韓文截圖。 |
 | 網頁翻譯 | 安裝擴充功能後，點選工具列圖示或網頁右鍵選單中的拾譯。開啟浮動按鈕可選語言、雙語閱讀或顯示原文。 |
 
-![拾譯 · 輸入翻譯](docs/images/input.png)
+![拾譯 · 輸入翻譯](../images/input.png)
 
 ## 安裝瀏覽器擴充功能
 
@@ -35,7 +35,7 @@
 4. 「持續翻譯」預設關閉。授權後，新頁面及切換到的分頁會自動翻譯。「一律翻譯此網站」或「永不翻譯此網站」優先於全域設定。選「跟隨全域設定」清除例外。子網域分開設定。
 5. 更新時覆蓋原擴充功能資料夾，在管理頁重新載入擴充功能，再重新整理網頁。
 
-![網頁翻譯 · 瀏覽器擴充功能](docs/images/web.png)
+![網頁翻譯 · 瀏覽器擴充功能](../images/web.png)
 
 ## 隱私、效能與疑難排解
 
@@ -55,6 +55,6 @@ Set-Location Shiyi
 
 ## 授權與元件
 
-拾譯原始碼採用 [MIT 授權](LICENSE)。模型、詞典、OCR、推論引擎與執行階段各自適用原有授權。
+拾譯原始碼採用 [MIT 授權](../../LICENSE)。模型、詞典、OCR、推論引擎與執行階段各自適用原有授權。
 
 [Hy-MT3](https://modelscope.cn/models/Tencent-Hunyuan/Hy-MT3-1.8B-GGUF) · [llama.cpp](https://github.com/ggml-org/llama.cpp) · [RapidOcrNet](https://github.com/BobLd/RapidOcrNet) · [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) · [ECDICT](https://github.com/skywind3000/ECDICT)

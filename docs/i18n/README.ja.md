@@ -1,13 +1,13 @@
-<p align="center"><img src="BrowserExtension/icon.png" width="72" alt="Shiyi"></p>
+<p align="center"><img src="../../src/BrowserExtension/icon.png" width="72" alt="Shiyi"></p>
 <h1 align="center">Shiyi</h1>
 
-[简体中文](README.md) · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · **日本語** · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md)
+[简体中文](../../README.md) · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · **日本語** · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md)
 
 Windows で選択したテキスト、スクリーンショット、入力文、ウェブページを翻訳できます。モデルの取得後はローカルで翻訳でき、クラウドの API キーは不要です。
 
 **[Windows x64 インストーラー](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Chrome / Edge 拡張機能](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[チェックサム](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [リリース一覧](https://github.com/I-P-E-N-G/Shiyi/releases)
 
-![Shiyi 設定 · 表示言語](docs/images/settings-ja.png)
+![Shiyi 設定 · 表示言語](../images/settings-ja.png)
 
 ## インストールと言語の切り替え
 
@@ -25,7 +25,7 @@ Windows で選択したテキスト、スクリーンショット、入力文、
 | スクリーン翻訳 | `Ctrl+Alt+X` を押して範囲をドラッグします。`Esc` でキャンセルできます。キーと重ね表示は設定で変更できます。韓国語への翻訳は可能ですが、現在の OCR はハングルを認識できません。 |
 | ウェブ翻訳 | 拡張機能のアイコンまたは右クリックメニューから起動します。フローティングボタンで言語、対訳表示、原文表示を選べます。 |
 
-![Shiyi · テキスト翻訳](docs/images/input.png)
+![Shiyi · テキスト翻訳](../images/input.png)
 
 ## ブラウザ拡張機能の導入
 
@@ -35,7 +35,7 @@ Windows で選択したテキスト、スクリーンショット、入力文、
 4. 「自動翻訳」は初期状態でオフです。アクセスを許可すると、新しいページや切り替え先のタブを翻訳します。「このサイトを常に翻訳」「このサイトを翻訳しない」は全体設定より優先されます。「全体設定に従う」で解除します。サブドメインは個別に扱います。
 5. 更新時は同じフォルダーに上書きし、管理画面で拡張機能を再読み込みしてからページを更新します。
 
-![ウェブ翻訳 · ブラウザ拡張機能](docs/images/web.png)
+![ウェブ翻訳 · ブラウザ拡張機能](../images/web.png)
 
 ## プライバシー、性能とトラブル対処
 
@@ -55,6 +55,6 @@ Set-Location Shiyi
 
 ## ライセンスと構成要素
 
-Shiyi のソースコードには [MIT ライセンス](LICENSE) が適用されます。モデル、辞書、OCR、推論エンジン、ランタイムにはそれぞれのライセンスが適用されます。
+Shiyi のソースコードには [MIT ライセンス](../../LICENSE) が適用されます。モデル、辞書、OCR、推論エンジン、ランタイムにはそれぞれのライセンスが適用されます。
 
 [Hy-MT3](https://modelscope.cn/models/Tencent-Hunyuan/Hy-MT3-1.8B-GGUF) · [llama.cpp](https://github.com/ggml-org/llama.cpp) · [RapidOcrNet](https://github.com/BobLd/RapidOcrNet) · [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) · [ECDICT](https://github.com/skywind3000/ECDICT)

@@ -1,13 +1,13 @@
-<p align="center"><img src="BrowserExtension/icon.png" width="72" alt="Shiyi"></p>
+<p align="center"><img src="../../src/BrowserExtension/icon.png" width="72" alt="Shiyi"></p>
 <h1 align="center">Shiyi</h1>
 
-[简体中文](README.md) · [繁體中文](README.zh-Hant.md) · **English** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md)
+[简体中文](../../README.md) · [繁體中文](README.zh-Hant.md) · **English** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md)
 
 Translate selected text, screenshots, typed sentences and web pages on Windows. Once the model is downloaded, translation runs locally without a cloud API key.
 
 **[Windows x64 installer](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Chrome / Edge extension](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[Checksums](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [All releases](https://github.com/I-P-E-N-G/Shiyi/releases)
 
-![Shiyi Settings · Display language](docs/images/settings-en.png)
+![Shiyi Settings · Display language](../images/settings-en.png)
 
 ## Install and choose your language
 
@@ -25,7 +25,7 @@ Translate selected text, screenshots, typed sentences and web pages on Windows. 
 | Screenshot | Press `Ctrl+Alt+X`, then drag a rectangle. Press `Esc` to cancel. Change the shortcut or disable the overlay under Screenshot. You can translate into Korean, but the current OCR dictionary cannot read Korean screenshots. |
 | Web pages | After installing the extension, use the toolbar icon or the Shiyi context menu. The floating panel offers language selection, bilingual reading and a way to restore the original. |
 
-![Shiyi · Text translation](docs/images/input.png)
+![Shiyi · Text translation](../images/input.png)
 
 ## Install the browser extension
 
@@ -35,7 +35,7 @@ Translate selected text, screenshots, typed sentences and web pages on Windows. 
 4. **Auto-translate** is off by default. Grant site access to translate new pages and tabs as you visit them. **Always translate this site** and **Never translate this site** override the global setting. Choose **Use global setting** to remove an exception. Subdomains have separate rules.
 5. To upgrade, replace the files in the same folder, reload the extension on the extensions page, then refresh any open pages.
 
-![Web pages · Browser extension](docs/images/web.png)
+![Web pages · Browser extension](../images/web.png)
 
 ## Privacy, performance and troubleshooting
 
@@ -55,6 +55,6 @@ Set-Location Shiyi
 
 ## License and components
 
-Shiyi source code is available under the [MIT License](LICENSE). The model, dictionary, OCR, inference engine and runtimes retain their own licenses.
+Shiyi source code is available under the [MIT License](../../LICENSE). The model, dictionary, OCR, inference engine and runtimes retain their own licenses.
 
 [Hy-MT3](https://modelscope.cn/models/Tencent-Hunyuan/Hy-MT3-1.8B-GGUF) · [llama.cpp](https://github.com/ggml-org/llama.cpp) · [RapidOcrNet](https://github.com/BobLd/RapidOcrNet) · [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) · [ECDICT](https://github.com/skywind3000/ECDICT)

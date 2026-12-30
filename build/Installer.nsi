@@ -12,7 +12,7 @@ InstallDirRegKey HKCU "${UninstallKey}" "InstallLocation"
 RequestExecutionLevel user
 SetCompressor zlib
 
-!define MUI_ICON "Translator.ico"
+!define MUI_ICON "..\src\Shiyi\Assets\Translator.ico"
 !define MUI_FINISHPAGE_RUN "$INSTDIR\App\Shiyi.exe"
 !define MUI_FINISHPAGE_RUN_TEXT "$(RunApp)"
 !define MUI_FINISHPAGE_SHOWREADME

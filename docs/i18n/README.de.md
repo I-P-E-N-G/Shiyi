@@ -1,13 +1,13 @@
-<p align="center"><img src="BrowserExtension/icon.png" width="72" alt="Shiyi"></p>
+<p align="center"><img src="../../src/BrowserExtension/icon.png" width="72" alt="Shiyi"></p>
 <h1 align="center">Shiyi</h1>
 
-[简体中文](README.md) · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · **Deutsch** · [Español](README.es.md)
+[简体中文](../../README.md) · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · **Deutsch** · [Español](README.es.md)
 
 Übersetzen Sie markierten Text, Bildschirmfotos, eigene Eingaben und Webseiten unter Windows. Nach dem Modelldownload arbeitet Shiyi lokal auf Ihrem PC. Ein Cloud-API-Schlüssel ist nicht erforderlich.
 
 **[Windows x64 installieren](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Erweiterung für Chrome / Edge](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[Prüfsummen](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [Alle Versionen](https://github.com/I-P-E-N-G/Shiyi/releases)
 
-![Shiyi-Einstellungen · Anzeigesprache](docs/images/settings-de.png)
+![Shiyi-Einstellungen · Anzeigesprache](../images/settings-de.png)
 
 ## Installation und Sprachwahl
 
@@ -25,7 +25,7 @@
 | Bildschirmfoto | `Strg+Alt+X` drücken und einen Bereich aufziehen. `Esc` bricht ab. Kürzel und Einblendung sind einstellbar. Koreanisch ist als Zielsprache verfügbar, die OCR erkennt jedoch keine koreanische Schrift. |
 | Webseiten | Erweiterungssymbol oder Kontextmenü verwenden. In der schwebenden Leiste können Sie Sprachen wählen, beide Texte anzeigen oder das Original wiederherstellen. |
 
-![Shiyi · Texteingabe](docs/images/input.png)
+![Shiyi · Texteingabe](../images/input.png)
 
 ## Browsererweiterung installieren
 
@@ -35,7 +35,7 @@
 4. „Automatisch übersetzen“ ist anfangs aus. Erlauben Sie den Zugriff, um neue Seiten und aufgerufene Tabs zu übersetzen. „Diese Website immer übersetzen“ und „Diese Website nie übersetzen“ haben Vorrang. „Globale Einstellung“ löscht die Ausnahme. Subdomains werden getrennt behandelt.
 5. Ersetzen Sie bei Updates die Dateien im selben Ordner, laden Sie die Erweiterung neu und aktualisieren Sie die geöffneten Webseiten.
 
-![Webseiten · Browsererweiterung](docs/images/web.png)
+![Webseiten · Browsererweiterung](../images/web.png)
 
 ## Datenschutz, Leistung und Fehlerbehebung
 
@@ -55,6 +55,6 @@ Set-Location Shiyi
 
 ## Lizenz und Komponenten
 
-Der Shiyi-Quellcode steht unter der [MIT-Lizenz](LICENSE). Für Modell, Wörterbuch, OCR, Inferenz-Engine und Laufzeitumgebungen gelten die jeweiligen eigenen Lizenzen.
+Der Shiyi-Quellcode steht unter der [MIT-Lizenz](../../LICENSE). Für Modell, Wörterbuch, OCR, Inferenz-Engine und Laufzeitumgebungen gelten die jeweiligen eigenen Lizenzen.
 
 [Hy-MT3](https://modelscope.cn/models/Tencent-Hunyuan/Hy-MT3-1.8B-GGUF) · [llama.cpp](https://github.com/ggml-org/llama.cpp) · [RapidOcrNet](https://github.com/BobLd/RapidOcrNet) · [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) · [ECDICT](https://github.com/skywind3000/ECDICT)

@@ -1,7 +1,7 @@
 <Window x:Class="Shiyi.SettingsWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="{DynamicResource Ui.SettingsTitle}" Icon="Translator.ico" Width="888" Height="648" UseLayoutRounding="True"
+        Title="{DynamicResource Ui.SettingsTitle}" Icon="/Assets/Translator.ico" Width="888" Height="648" UseLayoutRounding="True"
         WindowStartupLocation="CenterScreen" WindowStyle="None" ResizeMode="CanMinimize"
         AllowsTransparency="True" Background="Transparent" ShowInTaskbar="True"
         FontFamily="Microsoft YaHei UI, Segoe UI" FontSize="14" Foreground="#192639">
@@ -262,7 +262,7 @@
                 <DockPanel>
                     <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="13,2,0,8" Height="64"
                                 MouseLeftButtonDown="DragWindow" Background="Transparent">
-                        <Image Source="BrowserExtension/icon.png" Width="36" Height="36" RenderOptions.BitmapScalingMode="HighQuality" />
+                        <Image Source="/Assets/icon.png" Width="36" Height="36" RenderOptions.BitmapScalingMode="HighQuality" />
                         <TextBlock Text="{DynamicResource Ui.AppName}" FontWeight="SemiBold" FontSize="21" Margin="11,0,0,0" VerticalAlignment="Center" />
                     </StackPanel>
                     <TextBlock DockPanel.Dock="Bottom" Text="v1.8.0" Margin="15,0,0,12" Foreground="#768295" FontSize="12" />

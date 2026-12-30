@@ -7,6 +7,12 @@ Windows で選択したテキスト、スクリーンショット、入力文、
 
 **[Windows x64 インストーラー](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Chrome / Edge 拡張機能](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[チェックサム](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [リリース一覧](https://github.com/I-P-E-N-G/Shiyi/releases)
 
+> **推奨動作環境**
+>
+> Windows 11 x64、AVX2 対応の 6 コア以上の CPU、16 GB 以上のメモリ、SSD に 3 GB の空き容量。
+>
+> CPU だけでも翻訳できます。高速化には、VRAM を 4 GB 以上搭載した Vulkan 対応の単体 GPU を推奨します。自動モードでは、VRAM の空き容量が 2.5 GiB 未満の場合に CPU を使用します。
+
 ![Shiyi 設定 · 表示言語](../images/settings-ja.png)
 
 ## インストールと言語の切り替え

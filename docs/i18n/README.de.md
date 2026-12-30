@@ -7,6 +7,12 @@
 
 **[Windows x64 installieren](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Erweiterung für Chrome / Edge](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[Prüfsummen](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [Alle Versionen](https://github.com/I-P-E-N-G/Shiyi/releases)
 
+> **Empfohlene Systemausstattung**
+>
+> Windows 11 x64, ein Prozessor mit mindestens 6 Kernen und AVX2-Unterstützung, mindestens 16 GB RAM und 3 GB freier Speicherplatz auf einer SSD.
+>
+> Shiyi übersetzt auch allein mit der CPU. Für die Beschleunigung empfehlen wir eine dedizierte Vulkan-fähige Grafikkarte mit mindestens 4 GB VRAM. Sind weniger als 2,5 GiB VRAM frei, nutzt der Automatikmodus die CPU.
+
 ![Shiyi-Einstellungen · Anzeigesprache](../images/settings-de.png)
 
 ## Installation und Sprachwahl

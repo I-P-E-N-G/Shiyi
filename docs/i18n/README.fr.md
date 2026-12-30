@@ -7,6 +7,12 @@ Traduisez une sélection, une capture, un texte saisi ou une page web sous Windo
 
 **[Installation Windows x64](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Extension Chrome / Edge](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[Sommes de contrôle](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [Toutes les versions](https://github.com/I-P-E-N-G/Shiyi/releases)
 
+> **Configuration recommandée**
+>
+> Windows 11 x64, un processeur compatible AVX2 doté d’au moins 6 cœurs, 16 Go de mémoire vive ou plus et 3 Go d’espace libre sur un SSD.
+>
+> Le processeur seul suffit pour traduire. Pour accélérer la traduction, nous recommandons une carte graphique dédiée compatible avec Vulkan et dotée d’au moins 4 Go de mémoire vidéo. En mode automatique, si moins de 2,5 Gio de mémoire vidéo sont disponibles, Shiyi utilise le processeur.
+
 ![Paramètres de Shiyi · Langue de l’interface](../images/settings-fr.png)
 
 ## Installation et choix de la langue

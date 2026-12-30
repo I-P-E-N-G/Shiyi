@@ -7,6 +7,12 @@ Windows에서 선택한 텍스트, 화면 캡처, 직접 입력한 문장과 웹
 
 **[Windows x64 설치 파일](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Chrome / Edge 확장 프로그램](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[체크섬](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [전체 릴리스](https://github.com/I-P-E-N-G/Shiyi/releases)
 
+> **권장 PC 사양**
+>
+> Windows 11 x64, AVX2를 지원하는 6코어 이상 CPU, 16 GB 이상의 RAM, SSD 여유 공간 3 GB.
+>
+> CPU만으로도 번역할 수 있습니다. 가속이 필요하면 VRAM이 4 GB 이상인 Vulkan 지원 외장 그래픽 카드를 권장합니다. 자동 모드에서는 사용 가능한 VRAM이 2.5 GiB 미만이면 CPU를 사용합니다.
+
 ![Shiyi 설정 · 표시 언어](../images/settings-ko.png)
 
 ## 설치 및 언어 변경

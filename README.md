@@ -7,6 +7,12 @@
 
 **[Windows x64 安装包](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Chrome / Edge 扩展](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[校验值](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [所有版本](https://github.com/I-P-E-N-G/Shiyi/releases)
 
+> **推荐电脑配置**
+>
+> Windows 11 x64，处理器支持 AVX2 且至少有 6 个核心，内存 16 GB 及以上，SSD 预留 3 GB 空间。
+>
+> 仅用 CPU 即可翻译。如需加速，推荐支持 Vulkan、显存至少 4 GB 的独立显卡。自动模式会检查空闲显存，低于 2.5 GiB 时改用 CPU。
+
 ![拾译 设置 · 界面语言](docs/images/settings-zh-Hans.png)
 
 ## 安装与语言切换

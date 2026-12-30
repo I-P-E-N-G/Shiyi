@@ -7,6 +7,12 @@ Translate selected text, screenshots, typed sentences and web pages on Windows. 
 
 **[Windows x64 installer](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Chrome / Edge extension](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[Checksums](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [All releases](https://github.com/I-P-E-N-G/Shiyi/releases)
 
+> **Recommended PC specifications**
+>
+> Windows 11 x64, a processor with at least 6 cores and AVX2 support, 16 GB of RAM or more, and 3 GB of free space on an SSD.
+>
+> Shiyi can translate on the CPU alone. For acceleration, we recommend a dedicated Vulkan-compatible GPU with at least 4 GB of VRAM. Auto mode falls back to the CPU if less than 2.5 GiB of VRAM is free.
+
 ![Shiyi Settings · Display language](../images/settings-en.png)
 
 ## Install and choose your language

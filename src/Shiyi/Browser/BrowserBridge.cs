@@ -13,7 +13,6 @@ namespace Shiyi;
 
 internal static class BrowserBridge
 {
-    private const string Origin = "chrome-extension://cohenjghejnhnonfinmmlljldjeekcjf/";
     private static readonly string PipeName = GetPipeName();
     private const int MaxFrame = 512 * 1024;
     internal const int MaxText = 12_000;
@@ -29,11 +28,21 @@ internal static class BrowserBridge
         return $"Shiyi.BrowserTranslation.v1.{identity.User!.Value}";
     }
 
+    // Use the same allowlist as the browser, pinned to the copy embedded at build time.
+    private static bool IsAllowedOrigin(string origin)
+    {
+        using var manifest = typeof(BrowserBridge).Assembly.GetManifestResourceStream("com.shiyi.translation.json");
+        if (manifest is null) return false;
+        using var document = JsonDocument.Parse(manifest);
+        return document.RootElement.GetProperty("allowed_origins").EnumerateArray()
+            .Any(item => item.ValueEquals(origin));
+    }
+
     [STAThread]
     public static int Main(string[] args)
     {
         if (args.Length != 0 && args[0].StartsWith("chrome-extension://", StringComparison.Ordinal))
-            return args[0] == Origin ? RunHostAsync().GetAwaiter().GetResult() : 1;
+            return IsAllowedOrigin(args[0]) ? RunHostAsync().GetAwaiter().GetResult() : 1;
 
         var app = new App();
         app.InitializeComponent();

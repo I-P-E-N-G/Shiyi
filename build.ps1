@@ -118,7 +118,6 @@ foreach ($name in @('LICENSE.txt', 'ThirdPartyNotices.txt')) {
 $browserExtension = Join-Path $PSScriptRoot 'src/BrowserExtension'
 $extensionTarget = Join-Path $stage 'BrowserExtension'
 New-Item -ItemType Directory -Force -Path $extensionTarget | Out-Null
-Copy-Item -LiteralPath (Join-Path $browserExtension 'com.shiyi.translation.json') -Destination $stage
 foreach ($name in 'manifest.json', 'background.js', 'panel.js', 'icon.png', 'icon16.png', 'icon32.png') {
     Copy-Item -LiteralPath (Join-Path $browserExtension $name) -Destination $extensionTarget
 }
@@ -127,6 +126,8 @@ Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'LICENSE') -Destination (Join-Pa
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'LICENSE') -Destination $extensionTarget
 $extensionZip = Join-Path $dist 'Shiyi-BrowserExtension.zip'
 Compress-Archive -Path (Join-Path $extensionTarget '*') -DestinationPath $extensionZip -Force
+& python (Join-Path $PSScriptRoot 'build/build-store-extension.py')
+if ($LASTEXITCODE -ne 0) { throw 'The Chrome Web Store extension could not be built.' }
 
 $installer = Join-Path $dist 'Shiyi-Setup-x64.exe'
 $compiler = Join-Path $nsis 'nsis-3.13/makensis.exe'

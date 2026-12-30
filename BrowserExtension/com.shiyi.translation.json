@@ -1,0 +1,7 @@
+{
+  "name": "com.shiyi.translation",
+  "description": "拾译本地翻译",
+  "path": "Shiyi.exe",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://cohenjghejnhnonfinmmlljldjeekcjf/"]
+}

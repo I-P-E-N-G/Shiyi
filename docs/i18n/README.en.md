@@ -9,9 +9,9 @@ Translate selected text, screenshots, typed sentences and web pages on Windows. 
 
 > **Recommended PC specifications**
 >
-> Windows 11 x64, a processor with at least 6 cores and AVX2 support, 16 GB of RAM or more, and 3 GB of free space on an SSD.
+> Windows 10 or 11 (x64), a processor with at least 6 cores, 16 GB of RAM or more, and 3 GB of free space on an SSD. We tested local translation on Windows 10 Enterprise LTSC 21H2.
 >
-> Shiyi can translate on the CPU alone. For acceleration, we recommend a dedicated Vulkan-compatible GPU with at least 4 GB of VRAM. Auto mode falls back to the CPU if less than 2.5 GiB of VRAM is free.
+> **We recommend a dedicated GPU with Vulkan support and at least 4 GB of VRAM.** It is usually faster than the CPU alone for long texts and full web pages. Shiyi also works on the CPU without a dedicated GPU.
 
 ![Shiyi Settings · Display language](../images/settings-en.png)
 

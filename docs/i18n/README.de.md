@@ -9,9 +9,9 @@
 
 > **Empfohlene Systemausstattung**
 >
-> Windows 11 x64, ein Prozessor mit mindestens 6 Kernen und AVX2-Unterstützung, mindestens 16 GB RAM und 3 GB freier Speicherplatz auf einer SSD.
+> Windows 10 oder 11 (x64), ein Prozessor mit mindestens 6 Kernen, mindestens 16 GB RAM und 3 GB freier Speicherplatz auf einer SSD. Wir haben die lokale Übersetzung unter Windows 10 Enterprise LTSC 21H2 getestet.
 >
-> Shiyi übersetzt auch allein mit der CPU. Für die Beschleunigung empfehlen wir eine dedizierte Vulkan-fähige Grafikkarte mit mindestens 4 GB VRAM. Sind weniger als 2,5 GiB VRAM frei, nutzt der Automatikmodus die CPU.
+> **Wir empfehlen eine dedizierte Grafikkarte mit Vulkan-Unterstützung und mindestens 4 GB Grafikspeicher.** Damit lassen sich lange Texte und ganze Webseiten meist schneller übersetzen als mit der CPU allein. Shiyi funktioniert auch ohne dedizierte Grafikkarte.
 
 ![Shiyi-Einstellungen · Anzeigesprache](../images/settings-de.png)
 

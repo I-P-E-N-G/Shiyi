@@ -9,9 +9,9 @@ Windows에서 선택한 텍스트, 화면 캡처, 직접 입력한 문장과 웹
 
 > **권장 PC 사양**
 >
-> Windows 11 x64, AVX2를 지원하는 6코어 이상 CPU, 16 GB 이상의 RAM, SSD 여유 공간 3 GB.
+> Windows 10 또는 11(x64), 6코어 이상 CPU, 16 GB 이상의 RAM, SSD 여유 공간 3 GB. Windows 10 Enterprise LTSC 21H2에서 로컬 번역이 정상적으로 작동하는 것을 확인했습니다.
 >
-> CPU만으로도 번역할 수 있습니다. 가속이 필요하면 VRAM이 4 GB 이상인 Vulkan 지원 외장 그래픽 카드를 권장합니다. 자동 모드에서는 사용 가능한 VRAM이 2.5 GiB 미만이면 CPU를 사용합니다.
+> **Vulkan을 지원하고 VRAM이 4 GB 이상인 외장 그래픽 카드를 권장합니다.** 긴 글이나 웹페이지 전체를 번역할 때 일반적으로 CPU만 사용할 때보다 빠릅니다. 외장 그래픽 카드 없이도 CPU로 번역할 수 있습니다.
 
 ![Shiyi 설정 · 표시 언어](../images/settings-ko.png)
 

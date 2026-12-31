@@ -9,9 +9,9 @@ Windows で選択したテキスト、スクリーンショット、入力文、
 
 > **推奨動作環境**
 >
-> Windows 11 x64、AVX2 対応の 6 コア以上の CPU、16 GB 以上のメモリ、SSD に 3 GB の空き容量。
+> Windows 10 / 11（x64）、6 コア以上の CPU、16 GB 以上のメモリ、SSD に 3 GB の空き容量。Windows 10 Enterprise LTSC 21H2 でローカル翻訳の動作を確認しました。
 >
-> CPU だけでも翻訳できます。高速化には、VRAM を 4 GB 以上搭載した Vulkan 対応の単体 GPU を推奨します。自動モードでは、VRAM の空き容量が 2.5 GiB 未満の場合に CPU を使用します。
+> **VRAM を 4 GB 以上搭載した Vulkan 対応の専用 GPU を推奨します。** 長文やウェブページ全体の翻訳では、通常、CPU だけで処理するよりも高速です。専用 GPU がなくても CPU で翻訳できます。
 
 ![Shiyi 設定 · 表示言語](../images/settings-ja.png)
 

@@ -9,9 +9,9 @@ Traduisez une sélection, une capture, un texte saisi ou une page web sous Windo
 
 > **Configuration recommandée**
 >
-> Windows 11 x64, un processeur compatible AVX2 doté d’au moins 6 cœurs, 16 Go de mémoire vive ou plus et 3 Go d’espace libre sur un SSD.
+> Windows 10 ou 11 (x64), un processeur doté d’au moins 6 cœurs, 16 Go de mémoire vive ou plus et 3 Go d’espace libre sur un SSD. Nous avons testé la traduction locale sous Windows 10 Entreprise LTSC 21H2.
 >
-> Le processeur seul suffit pour traduire. Pour accélérer la traduction, nous recommandons une carte graphique dédiée compatible avec Vulkan et dotée d’au moins 4 Go de mémoire vidéo. En mode automatique, si moins de 2,5 Gio de mémoire vidéo sont disponibles, Shiyi utilise le processeur.
+> **Nous recommandons une carte graphique dédiée compatible avec Vulkan et dotée d’au moins 4 Go de mémoire vidéo.** Elle accélère généralement la traduction des textes longs et des pages web entières. Shiyi fonctionne aussi avec le processeur seul.
 
 ![Paramètres de Shiyi · Langue de l’interface](../images/settings-fr.png)
 

@@ -9,9 +9,9 @@ Traduce texto seleccionado, capturas, frases escritas y páginas web en Windows.
 
 > **Configuración recomendada**
 >
-> Windows 11 x64, procesador de al menos 6 núcleos compatible con AVX2, 16 GB de RAM o más y 3 GB libres en una unidad SSD.
+> Windows 10 u 11 (x64), procesador de al menos 6 núcleos, 16 GB de RAM o más y 3 GB libres en una unidad SSD. Probamos la traducción local en Windows 10 Enterprise LTSC 21H2.
 >
-> Puedes traducir solo con la CPU. Para acelerar la traducción, recomendamos una tarjeta gráfica dedicada compatible con Vulkan con al menos 4 GB de memoria de vídeo. En modo automático, Shiyi usa la CPU si quedan menos de 2,5 GiB de memoria de vídeo libre.
+> **Recomendamos una tarjeta gráfica dedicada compatible con Vulkan y con al menos 4 GB de memoria de vídeo.** Suele acelerar la traducción de textos largos y páginas web completas. También puedes usar Shiyi solo con la CPU.
 
 ![Configuración de Shiyi · Idioma de la interfaz](../images/settings-es.png)
 

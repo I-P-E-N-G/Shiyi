@@ -5,7 +5,7 @@
 
 在 Windows 上翻譯選取的文字、螢幕截圖、輸入的句子或整個網頁。下載模型後即可在本機翻譯，無須雲端 API 金鑰。
 
-**[Windows x64 安裝程式](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Chrome / Edge 擴充功能](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[校驗值](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [所有版本](https://github.com/I-P-E-N-G/Shiyi/releases)
+**[Windows x64 安裝程式](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[從 Chrome 商店安裝](https://chromewebstore.google.com/detail/shiyi-%C2%B7-local-translation/bgnhmnkojhmkpocgnphpaoimhpimhacg)** · **[Chrome / Edge ZIP](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[校驗值](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [所有版本](https://github.com/I-P-E-N-G/Shiyi/releases)
 
 > **建議電腦規格**
 >
@@ -35,11 +35,22 @@
 
 ## 安裝瀏覽器擴充功能
 
-1. 保持桌面程式執行。將 `Shiyi-BrowserExtension.zip` 解壓縮到固定資料夾，或直接使用安裝位置下的 `App\BrowserExtension`。
+請先啟動拾譯 Windows 桌面版 **v1.8.1 或更新版本**，並等候模型下載完成。以下方式擇一即可。若要改用商店版，請先停用原本的離線版。
+
+### Chrome 線上應用程式商店（推薦）
+
+使用 Chrome 開啟[拾譯的商店頁面](https://chromewebstore.google.com/detail/shiyi-%C2%B7-local-translation/bgnhmnkojhmkpocgnphpaoimhpimhacg)，按一下「加到 Chrome」，再確認「新增擴充功能」。無須啟用開發人員模式。
+
+### 離線安裝（Chrome / Edge）
+
+1. 將 `Shiyi-BrowserExtension.zip` 解壓縮到固定資料夾，或直接使用安裝位置下的 `App\BrowserExtension`。
 2. 開啟 `chrome://extensions` 或 `edge://extensions`，啟用開發人員模式，載入未封裝的擴充功能。選擇**直接包含 manifest.json** 的資料夾。
-3. 釘選擴充功能，在一般 HTTP 或 HTTPS 網頁點選圖示。開啟「雙語閱讀」後，譯文會顯示於原文下方。瀏覽器內部頁面無法使用。
-4. 「持續翻譯」預設關閉。授權後，新頁面及切換到的分頁會自動翻譯。「一律翻譯此網站」或「永不翻譯此網站」優先於全域設定。選「跟隨全域設定」清除例外。子網域分開設定。
-5. 更新時覆蓋原擴充功能資料夾，在管理頁重新載入擴充功能，再重新整理網頁。
+3. 更新時覆蓋原擴充功能資料夾，在管理頁重新載入擴充功能，再重新整理網頁。
+
+### 使用擴充功能
+
+1. 釘選擴充功能，在一般 HTTP 或 HTTPS 網頁點選圖示。開啟「雙語閱讀」後，譯文會顯示於原文下方。瀏覽器內部頁面無法使用。
+2. 「持續翻譯」預設關閉。授權後，新頁面及切換到的分頁會自動翻譯。「一律翻譯此網站」或「永不翻譯此網站」優先於全域設定。選「跟隨全域設定」清除例外。子網域分開設定。
 
 ![網頁翻譯 · 瀏覽器擴充功能](../images/web.png)
 

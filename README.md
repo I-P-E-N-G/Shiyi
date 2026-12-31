@@ -5,7 +5,7 @@
 
 拾译是一款 Windows 离线翻译工具，支持划词翻译、截图 OCR、双栏输入翻译和 Chrome / Edge 网页双语阅读。首次下载约 1.35 GB 的模型后，翻译在本机完成，无需 API 密钥。
 
-**[Windows x64 安装包](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Chrome / Edge 扩展](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[校验值](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [所有版本](https://github.com/I-P-E-N-G/Shiyi/releases)
+**[Windows x64 安装包](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[从 Chrome 商店安装](https://chromewebstore.google.com/detail/shiyi-%C2%B7-local-translation/bgnhmnkojhmkpocgnphpaoimhpimhacg)** · **[Chrome / Edge ZIP](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[校验值](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [所有版本](https://github.com/I-P-E-N-G/Shiyi/releases)
 
 > **推荐电脑配置**
 >
@@ -35,11 +35,22 @@
 
 ## 安装浏览器扩展
 
-1. 保持拾译桌面端运行。将 `Shiyi-BrowserExtension.zip` 解压到固定目录，或直接使用安装目录中的 `App\BrowserExtension`。两种方式选一种即可。
+先启动拾译 Windows 桌面端 **v1.8.1 或更高版本**，等模型下载完成。以下方式任选一种。从离线版切换时，先停用旧扩展。
+
+### Chrome 应用商店（推荐）
+
+用 Chrome 打开[拾译的商店页面](https://chromewebstore.google.com/detail/shiyi-%C2%B7-local-translation/bgnhmnkojhmkpocgnphpaoimhpimhacg)，点击「添加至 Chrome」，再确认「添加扩展程序」。无需开启开发者模式。
+
+### 离线安装（Chrome / Edge）
+
+1. 将 `Shiyi-BrowserExtension.zip` 解压到固定目录，或直接使用安装目录中的 `App\BrowserExtension`。两种方式选一种即可。
 2. 打开 `chrome://extensions` 或 `edge://extensions`，开启「开发者模式」，点击「加载已解压的扩展程序」，选择**直接包含 manifest.json** 的文件夹。不要选择 ZIP 文件。
-3. 固定扩展，打开普通 HTTP 或 HTTPS 网页并点击拾译。开启「双语阅读」会把译文放在原文下方。浏览器内部页面不支持注入扩展。
-4. 「持续翻译」默认关闭。开启后，浏览器会请求访问网站的权限，新页面和切换到的标签页会自动翻译。「始终翻译此网站」可仅对当前主机启用，「从不翻译此网站」优先于全局设置。「跟随全局设置」可清除例外。子域名单独设置。
-5. 更新插件时，用新版文件覆盖原扩展目录，在扩展管理页点击重新加载，再刷新已打开的网页。
+3. 更新插件时，用新版文件覆盖原扩展目录，在扩展管理页点击重新加载，再刷新已打开的网页。
+
+### 使用扩展
+
+1. 固定扩展，打开普通 HTTP 或 HTTPS 网页并点击拾译。开启「双语阅读」会把译文放在原文下方。浏览器内部页面不支持注入扩展。
+2. 「持续翻译」默认关闭。开启后，浏览器会请求访问网站的权限，新页面和切换到的标签页会自动翻译。「始终翻译此网站」可仅对当前主机启用，「从不翻译此网站」优先于全局设置。「跟随全局设置」可清除例外。子域名单独设置。
 
 ![网页翻译 · 浏览器扩展](docs/images/web.png)
 

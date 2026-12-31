@@ -5,7 +5,7 @@
 
 Translate selected text, screenshots, typed sentences and web pages on Windows. Once the model is downloaded, translation runs locally without a cloud API key.
 
-**[Windows x64 installer](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Chrome / Edge extension](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[Checksums](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [All releases](https://github.com/I-P-E-N-G/Shiyi/releases)
+**[Windows x64 installer](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Add to Chrome](https://chromewebstore.google.com/detail/shiyi-%C2%B7-local-translation/bgnhmnkojhmkpocgnphpaoimhpimhacg)** · **[Chrome / Edge ZIP](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[Checksums](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [All releases](https://github.com/I-P-E-N-G/Shiyi/releases)
 
 > **Recommended PC specifications**
 >
@@ -35,11 +35,22 @@ Translate selected text, screenshots, typed sentences and web pages on Windows. 
 
 ## Install the browser extension
 
-1. Keep the desktop app running. Extract `Shiyi-BrowserExtension.zip` to a permanent folder, or use the bundled `App\BrowserExtension` inside the installation directory.
+Run **Shiyi for Windows v1.8.1 or later** and wait for the model download to finish. Choose one installation method. If you switch to the store version, disable the unpacked extension first.
+
+### Chrome Web Store (recommended)
+
+In Chrome, open [Shiyi in the Chrome Web Store](https://chromewebstore.google.com/detail/shiyi-%C2%B7-local-translation/bgnhmnkojhmkpocgnphpaoimhpimhacg), select **Add to Chrome**, then confirm **Add extension**. Developer mode is not required.
+
+### Offline installation (Chrome / Edge)
+
+1. Extract `Shiyi-BrowserExtension.zip` to a permanent folder, or use the bundled `App\BrowserExtension` inside the installation directory.
 2. Visit `chrome://extensions` or `edge://extensions`. Turn on Developer mode, click **Load unpacked**, and select the folder that directly contains `manifest.json`.
-3. Pin Shiyi and open an ordinary HTTP or HTTPS page. Click the extension and enable **Bilingual reading** to place translations below the original paragraphs. Browser-internal pages are excluded.
-4. **Auto-translate** is off by default. Grant site access to translate new pages and tabs as you visit them. **Always translate this site** and **Never translate this site** override the global setting. Choose **Use global setting** to remove an exception. Subdomains have separate rules.
-5. To upgrade, replace the files in the same folder, reload the extension on the extensions page, then refresh any open pages.
+3. To upgrade, replace the files in the same folder, reload the extension on the extensions page, then refresh any open pages.
+
+### Use the extension
+
+1. Pin Shiyi and open an ordinary HTTP or HTTPS page. Click the extension and enable **Bilingual reading** to place translations below the original paragraphs. Browser-internal pages are excluded.
+2. **Auto-translate** is off by default. Grant site access to translate new pages and tabs as you visit them. **Always translate this site** and **Never translate this site** override the global setting. Choose **Use global setting** to remove an exception. Subdomains have separate rules.
 
 ![Web pages · Browser extension](../images/web.png)
 

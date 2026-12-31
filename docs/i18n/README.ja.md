@@ -5,7 +5,7 @@
 
 Windows で選択したテキスト、スクリーンショット、入力文、ウェブページを翻訳できます。モデルの取得後はローカルで翻訳でき、クラウドの API キーは不要です。
 
-**[Windows x64 インストーラー](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Chrome / Edge 拡張機能](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[チェックサム](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [リリース一覧](https://github.com/I-P-E-N-G/Shiyi/releases)
+**[Windows x64 インストーラー](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Chrome に追加](https://chromewebstore.google.com/detail/shiyi-%C2%B7-local-translation/bgnhmnkojhmkpocgnphpaoimhpimhacg)** · **[Chrome / Edge ZIP](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[チェックサム](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [リリース一覧](https://github.com/I-P-E-N-G/Shiyi/releases)
 
 > **推奨動作環境**
 >
@@ -35,11 +35,22 @@ Windows で選択したテキスト、スクリーンショット、入力文、
 
 ## ブラウザ拡張機能の導入
 
-1. デスクトップアプリを起動したまま、`Shiyi-BrowserExtension.zip` を固定のフォルダーに展開します。インストール先の `App\BrowserExtension` も利用できます。
+Windows 版のShiyi **v1.8.1 以降**を起動し、モデルのダウンロードが完了するまで待ちます。以下のいずれかの方法を選んでください。ストア版に切り替える場合は、先に手動で読み込んだ拡張機能を無効にしてください。
+
+### Chrome ウェブストア（推奨）
+
+Chrome で [Shiyi のストアページ](https://chromewebstore.google.com/detail/shiyi-%C2%B7-local-translation/bgnhmnkojhmkpocgnphpaoimhpimhacg) を開き、［Chrome に追加］をクリックして［拡張機能を追加］で確定します。デベロッパー モードは不要です。
+
+### オフラインでインストール（Chrome / Edge）
+
+1. `Shiyi-BrowserExtension.zip` を固定のフォルダーに展開します。インストール先の `App\BrowserExtension` も利用できます。
 2. `chrome://extensions` または `edge://extensions` を開き、デベロッパーモードを有効にします。「パッケージ化されていない拡張機能を読み込む」で `manifest.json` が直下にあるフォルダーを選びます。
-3. アイコンを固定し、通常の HTTP または HTTPS ページでクリックします。「対訳表示」を有効にすると、段落の下に訳文が表示されます。ブラウザの内部ページには対応していません。
-4. 「自動翻訳」は初期状態でオフです。アクセスを許可すると、新しいページや切り替え先のタブを翻訳します。「このサイトを常に翻訳」「このサイトを翻訳しない」は全体設定より優先されます。「全体設定に従う」で解除します。サブドメインは個別に扱います。
-5. 更新時は同じフォルダーに上書きし、管理画面で拡張機能を再読み込みしてからページを更新します。
+3. 更新時は同じフォルダーに上書きし、管理画面で拡張機能を再読み込みしてからページを更新します。
+
+### 拡張機能の使い方
+
+1. アイコンを固定し、通常の HTTP または HTTPS ページでクリックします。「対訳表示」を有効にすると、段落の下に訳文が表示されます。ブラウザの内部ページには対応していません。
+2. 「自動翻訳」は初期状態でオフです。アクセスを許可すると、新しいページや切り替え先のタブを翻訳します。「このサイトを常に翻訳」「このサイトを翻訳しない」は全体設定より優先されます。「全体設定に従う」で解除します。サブドメインは個別に扱います。
 
 ![ウェブ翻訳 · ブラウザ拡張機能](../images/web.png)
 

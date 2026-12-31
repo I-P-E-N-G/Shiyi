@@ -5,7 +5,7 @@
 
 Übersetzen Sie markierten Text, Bildschirmfotos, eigene Eingaben und Webseiten unter Windows. Nach dem Modelldownload arbeitet Shiyi lokal auf Ihrem PC. Ein Cloud-API-Schlüssel ist nicht erforderlich.
 
-**[Windows x64 installieren](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Erweiterung für Chrome / Edge](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[Prüfsummen](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [Alle Versionen](https://github.com/I-P-E-N-G/Shiyi/releases)
+**[Windows x64 installieren](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Zu Chrome hinzufügen](https://chromewebstore.google.com/detail/shiyi-%C2%B7-local-translation/bgnhmnkojhmkpocgnphpaoimhpimhacg)** · **[Chrome / Edge ZIP](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[Prüfsummen](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [Alle Versionen](https://github.com/I-P-E-N-G/Shiyi/releases)
 
 > **Empfohlene Systemausstattung**
 >
@@ -35,11 +35,22 @@
 
 ## Browsererweiterung installieren
 
-1. Lassen Sie Shiyi laufen. Entpacken Sie `Shiyi-BrowserExtension.zip` in einen festen Ordner oder verwenden Sie `App\BrowserExtension` im Installationsverzeichnis.
+Starten Sie **Shiyi für Windows ab Version 1.8.1** und warten Sie, bis das Modell heruntergeladen ist. Wählen Sie eine der beiden Methoden. Deaktivieren Sie vor dem Wechsel zur Store-Version die entpackte Erweiterung.
+
+### Chrome Web Store (empfohlen)
+
+Öffnen Sie [Shiyi im Chrome Web Store](https://chromewebstore.google.com/detail/shiyi-%C2%B7-local-translation/bgnhmnkojhmkpocgnphpaoimhpimhacg) in Chrome. Klicken Sie auf **Hinzufügen** und bestätigen Sie mit **Erweiterung hinzufügen**. Der Entwicklermodus ist dafür nicht erforderlich.
+
+### Offline-Installation (Chrome / Edge)
+
+1. Entpacken Sie `Shiyi-BrowserExtension.zip` in einen festen Ordner oder verwenden Sie `App\BrowserExtension` im Installationsverzeichnis.
 2. Öffnen Sie `chrome://extensions` oder `edge://extensions`. Aktivieren Sie den Entwicklermodus und wählen Sie „Entpackte Erweiterung laden“. Wählen Sie den Ordner, der direkt die Datei `manifest.json` enthält.
-3. Heften Sie das Symbol an und klicken Sie auf einer normalen HTTP- oder HTTPS-Seite darauf. Die zweisprachige Ansicht stellt die Übersetzung unter den jeweiligen Absatz. Interne Browserseiten sind ausgenommen.
-4. „Automatisch übersetzen“ ist anfangs aus. Erlauben Sie den Zugriff, um neue Seiten und aufgerufene Tabs zu übersetzen. „Diese Website immer übersetzen“ und „Diese Website nie übersetzen“ haben Vorrang. „Globale Einstellung“ löscht die Ausnahme. Subdomains werden getrennt behandelt.
-5. Ersetzen Sie bei Updates die Dateien im selben Ordner, laden Sie die Erweiterung neu und aktualisieren Sie die geöffneten Webseiten.
+3. Ersetzen Sie bei Updates die Dateien im selben Ordner, laden Sie die Erweiterung neu und aktualisieren Sie die geöffneten Webseiten.
+
+### Erweiterung verwenden
+
+1. Heften Sie das Symbol an und klicken Sie auf einer normalen HTTP- oder HTTPS-Seite darauf. Die zweisprachige Ansicht stellt die Übersetzung unter den jeweiligen Absatz. Interne Browserseiten sind ausgenommen.
+2. „Automatisch übersetzen“ ist anfangs aus. Erlauben Sie den Zugriff, um neue Seiten und aufgerufene Tabs zu übersetzen. „Diese Website immer übersetzen“ und „Diese Website nie übersetzen“ haben Vorrang. „Globale Einstellung“ löscht die Ausnahme. Subdomains werden getrennt behandelt.
 
 ![Webseiten · Browsererweiterung](../images/web.png)
 

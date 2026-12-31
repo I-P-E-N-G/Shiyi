@@ -5,7 +5,7 @@
 
 Windows에서 선택한 텍스트, 화면 캡처, 직접 입력한 문장과 웹페이지를 번역합니다. 모델을 내려받은 뒤에는 클라우드 API 키 없이 PC에서 번역할 수 있습니다.
 
-**[Windows x64 설치 파일](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Chrome / Edge 확장 프로그램](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[체크섬](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [전체 릴리스](https://github.com/I-P-E-N-G/Shiyi/releases)
+**[Windows x64 설치 파일](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Chrome에 추가](https://chromewebstore.google.com/detail/shiyi-%C2%B7-local-translation/bgnhmnkojhmkpocgnphpaoimhpimhacg)** · **[Chrome / Edge ZIP](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[체크섬](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [전체 릴리스](https://github.com/I-P-E-N-G/Shiyi/releases)
 
 > **권장 PC 사양**
 >
@@ -35,11 +35,22 @@ Windows에서 선택한 텍스트, 화면 캡처, 직접 입력한 문장과 웹
 
 ## 브라우저 확장 프로그램 설치
 
-1. 데스크톱 앱을 실행한 상태로 `Shiyi-BrowserExtension.zip`을 고정된 폴더에 풉니다. 설치 폴더의 `App\BrowserExtension`을 사용해도 됩니다.
+**Windows용 Shiyi v1.8.1 이상**을 실행하고 모델 다운로드가 끝날 때까지 기다리세요. 아래 방법 중 하나만 선택하세요. 스토어 버전으로 전환할 때는 직접 설치한 확장 프로그램을 먼저 사용 중지하세요.
+
+### Chrome 웹 스토어(권장)
+
+Chrome에서 [Shiyi 스토어 페이지](https://chromewebstore.google.com/detail/shiyi-%C2%B7-local-translation/bgnhmnkojhmkpocgnphpaoimhpimhacg)를 열고 **Chrome에 추가**를 누른 다음 **확장 프로그램 추가**를 선택하세요. 개발자 모드를 켤 필요가 없습니다.
+
+### 오프라인 설치(Chrome / Edge)
+
+1. `Shiyi-BrowserExtension.zip`을 고정된 폴더에 풉니다. 설치 폴더의 `App\BrowserExtension`을 사용해도 됩니다.
 2. `chrome://extensions` 또는 `edge://extensions`에서 개발자 모드를 켭니다. 압축해제된 확장 프로그램 로드를 선택하고 `manifest.json`이 바로 들어 있는 폴더를 엽니다.
-3. 아이콘을 고정하고 일반 HTTP 또는 HTTPS 페이지에서 클릭하세요. ‘이중 언어 읽기’를 켜면 문단 아래에 번역이 표시됩니다. 브라우저 내부 페이지에서는 작동하지 않습니다.
-4. ‘자동 번역’의 기본값은 꺼짐입니다. 권한을 허용하면 새 페이지와 전환한 탭이 번역됩니다. ‘이 사이트 항상 번역’ 및 ‘이 사이트 번역 안 함’이 우선 적용됩니다. ‘전역 설정 따르기’로 예외를 해제합니다. 하위 도메인은 개별 적용됩니다.
-5. 업데이트할 때는 같은 폴더에 덮어쓴 후 관리 페이지에서 확장 프로그램을 다시 로드하고 웹페이지를 새로고침합니다.
+3. 업데이트할 때는 같은 폴더에 덮어쓴 후 관리 페이지에서 확장 프로그램을 다시 로드하고 웹페이지를 새로고침합니다.
+
+### 확장 프로그램 사용하기
+
+1. 아이콘을 고정하고 일반 HTTP 또는 HTTPS 페이지에서 클릭하세요. ‘이중 언어 읽기’를 켜면 문단 아래에 번역이 표시됩니다. 브라우저 내부 페이지에서는 작동하지 않습니다.
+2. ‘자동 번역’의 기본값은 꺼짐입니다. 권한을 허용하면 새 페이지와 전환한 탭이 번역됩니다. ‘이 사이트 항상 번역’ 및 ‘이 사이트 번역 안 함’이 우선 적용됩니다. ‘전역 설정 따르기’로 예외를 해제합니다. 하위 도메인은 개별 적용됩니다.
 
 ![웹페이지 번역 · 브라우저 확장 프로그램](../images/web.png)
 

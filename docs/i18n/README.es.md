@@ -5,7 +5,7 @@
 
 Traduce texto seleccionado, capturas, frases escritas y páginas web en Windows. Una vez descargado el modelo, la traducción se ejecuta en tu PC sin claves de API en la nube.
 
-**[Instalador Windows x64](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Extensión Chrome / Edge](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[Sumas de verificación](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [Todas las versiones](https://github.com/I-P-E-N-G/Shiyi/releases)
+**[Instalador Windows x64](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-Setup-x64.exe)** &nbsp; · &nbsp; **[Añadir a Chrome](https://chromewebstore.google.com/detail/shiyi-%C2%B7-local-translation/bgnhmnkojhmkpocgnphpaoimhpimhacg)** · **[Chrome / Edge ZIP](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/Shiyi-BrowserExtension.zip)** &nbsp; · &nbsp; **[Sumas de verificación](https://github.com/I-P-E-N-G/Shiyi/releases/latest/download/SHA256SUMS.txt)** · [Todas las versiones](https://github.com/I-P-E-N-G/Shiyi/releases)
 
 > **Configuración recomendada**
 >
@@ -35,11 +35,22 @@ Traduce texto seleccionado, capturas, frases escritas y páginas web en Windows.
 
 ## Instalar la extensión
 
-1. Mantén abierta la aplicación de escritorio. Extrae `Shiyi-BrowserExtension.zip` en una carpeta permanente o usa la carpeta `App\BrowserExtension` de la instalación.
+Abre **Shiyi para Windows v1.8.1 o posterior** y espera a que se descargue el modelo. Elige un solo método. Si cambias a la versión de la tienda, desactiva primero la extensión descomprimida.
+
+### Chrome Web Store (recomendado)
+
+En Chrome, abre [Shiyi en Chrome Web Store](https://chromewebstore.google.com/detail/shiyi-%C2%B7-local-translation/bgnhmnkojhmkpocgnphpaoimhpimhacg), pulsa **Añadir a Chrome** y confirma con **Añadir extensión**. No necesitas activar el modo de desarrollador.
+
+### Instalación sin conexión (Chrome / Edge)
+
+1. Extrae `Shiyi-BrowserExtension.zip` en una carpeta permanente o usa la carpeta `App\BrowserExtension` de la instalación.
 2. Abre `chrome://extensions` o `edge://extensions`. Activa el modo de desarrollador y pulsa «Cargar descomprimida». Selecciona la carpeta que contiene directamente `manifest.json`.
-3. Fija el icono y púlsalo en una página HTTP o HTTPS normal. «Lectura bilingüe» muestra la traducción debajo de cada párrafo original. Las páginas internas del navegador no admiten la extensión.
-4. «Traducción automática» está desactivada de inicio. Concede acceso para traducir nuevas páginas y pestañas al visitarlas. «Traducir siempre este sitio» y «No traducir nunca este sitio» tienen prioridad. «Usar ajuste global» elimina la excepción. Cada subdominio tiene sus propias reglas.
-5. Para actualizar, reemplaza los archivos en la misma carpeta, recarga la extensión desde el administrador y actualiza las páginas abiertas.
+3. Para actualizar, reemplaza los archivos en la misma carpeta, recarga la extensión desde el administrador y actualiza las páginas abiertas.
+
+### Uso de la extensión
+
+1. Fija el icono y púlsalo en una página HTTP o HTTPS normal. «Lectura bilingüe» muestra la traducción debajo de cada párrafo original. Las páginas internas del navegador no admiten la extensión.
+2. «Traducción automática» está desactivada de inicio. Concede acceso para traducir nuevas páginas y pestañas al visitarlas. «Traducir siempre este sitio» y «No traducir nunca este sitio» tienen prioridad. «Usar ajuste global» elimina la excepción. Cada subdominio tiene sus propias reglas.
 
 ![Páginas web · Extensión del navegador](../images/web.png)
 
